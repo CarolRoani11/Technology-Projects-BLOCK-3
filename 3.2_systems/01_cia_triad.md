@@ -29,7 +29,9 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 
 **Questions**
 - Who can read this file?
+Ans:-Only file owner and privileged users such as root can read this file.
 - How does file permission protect confidentiality?
+Ans:-File permissions protect confidentiality by preventing unauthorised users from accessing sensitive information.
 
 ## Part 2 – Integrity
 
@@ -38,6 +40,7 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
     sha256sum secrets.txt
     ```
     _What does "hash" do?
+Ans:- A hash converts the contents of a file into a fixed-length digital fingerprint. It helps verify data intergrity by detecting whether the file has been modified.
 
 1. Save the output.
 
@@ -51,7 +54,9 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 
 ** Questions**
 - Did the hash change?
+Ans:-Yes, the hash changes when the contents of the file are modified, even if only one character is changed.
 - Why do security systems use hashing?
+Ans:- Security system use hashing to ensure data integrity and detect unauthorised modifications by comparing the original hash with the current hash of a file.
 
 
 # Part 3 – Availability
@@ -68,7 +73,9 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 
 **Questions**
 - Why is system uptime important?
+Ans:-System uptime is important because it indicates how long a system has been running without interruption. High uptime helps ensure that services remain available and reliable for users.
 - What happens if a system is unavailable?
+Ans:- If a system is unavailable, users cannot access its services or information. This can cause disruption, reduces productivity and financial losses.
 
 ## Deliverables
 Include:
@@ -77,3 +84,4 @@ Include:
 - Answers to questions
 - Reflection
     >Explain how this activity demonstrated the CIA triad.
+

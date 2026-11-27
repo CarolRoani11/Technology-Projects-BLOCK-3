@@ -27,7 +27,9 @@ Run:
 ### Questions
 
 1.  What message appears after enabling the firewall?
+Ans:- Firewall is active and enabled on system startup.
 2.  Why are firewalls important?
+Ans:- Firewalls are important because theyb protect computers and networks from unauthorised access by monitoring and outgoing network traffic.
 
 ------------------------------------------------------------------------
 
@@ -45,8 +47,12 @@ Run:
 ### Questions
 
 1.  What rule was added?
+Ans:- A firewall rule was added to allow incoming SSH connections through TCP port 22 for both IPv4 and IPv6.
 2.  Why must SSH be allowed?
+Ans:- SSH must be allowed when remote access is required so that authorised users access and manage the raspberry pi from another computer.
 
 ### Reflection
 
 Explain how firewalls help protect systems from unauthorised access.
+Ans:- Firewalls protect systems by monitoring and filtering network traffic based on security rules. They bloack unwanted connections whiole allowing permitted traffic, This helps prevent unauthorised access and reduces the risk of cyberattacks.
+
