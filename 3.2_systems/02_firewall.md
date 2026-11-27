@@ -7,6 +7,7 @@ Run:
     sudo apt install ufw
 
 ### Screenshot
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/bd51babd-b7d2-4cba-8cea-556e29c1ce5d" />
 
 (Add screenshot)
 
