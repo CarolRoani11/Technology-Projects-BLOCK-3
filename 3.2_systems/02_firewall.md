@@ -21,7 +21,8 @@ Run:
 
 ### Screenshot
 
-(Add screenshot)
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/a0e68f24-e6ae-42a5-af5c-564c9d5094c1" />
+
 
 ### Questions
 
