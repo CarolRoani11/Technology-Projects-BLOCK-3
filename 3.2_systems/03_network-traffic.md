@@ -22,7 +22,8 @@ Let the capture run for about 20 seconds.
 
 ### Screenshot
 
-(Add screenshot)
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/f8423b55-e900-4e7b-a1ce-3a3e2188d2ca" />
+
 
 ### Questions
 
