@@ -39,8 +39,8 @@ Run:
     sudo ufw status
 
 ### Screenshot
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/617aa9fb-c7a5-4081-986c-ad9d953ef71b" />
 
-(Add screenshot)
 
 ### Questions
 
